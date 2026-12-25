@@ -1,8 +1,8 @@
 # Cask for Dusty, the open menu bar disk and memory cleaner.
 # Bumped on each release of yagcioglutoprak/dusty.
 cask "dusty" do
-  version "2.1.0"
-  sha256 "4596b1c1c26232f270eb22fface2040c57d10a7dc4ffc8580e6f3dac8884ea49"
+  version "3.0.0"
+  sha256 "18dd4fd1d0c4bee4ee9de45a2c8307328a9758f53d772eaec4eb5bc96e90886e"
 
   url "https://github.com/yagcioglutoprak/dusty/releases/download/v#{version}/Dusty-#{version}.dmg"
   name "Dusty"
